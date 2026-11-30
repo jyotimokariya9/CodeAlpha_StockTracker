@@ -1,0 +1,6 @@
+STOCK PORTFOLIO REPORT
+AAPL: 5 shares = $900
+TSLA: 2 shares = $500
+GOOGL: 3 shares = $420
+
+Total Investment: $1820
